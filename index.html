@@ -46,7 +46,7 @@
 
     <!-- COMPANY -->
     <section id="empresa" class="section-padding container">
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl); align-items: center;">
+      <div class="grid-2col">
         <div class="reveal">
           <h2 style="color: var(--primary); margin-bottom: var(--space-s);" data-i18n="company.title">Welcome to Biotropic</h2>
           <p style="font-size: var(--step-1); margin-bottom: var(--space-m);" data-i18n="company.desc1">
@@ -162,7 +162,7 @@
 
     <!-- QUOTE -->
     <section id="cotizacion" class="section-padding" style="background: var(--base); color: var(--surface);">
-      <div class="container" style="display: grid; grid-template-columns: 1fr 1.2fr; gap: var(--space-3xl); align-items: start;">
+      <div class="container grid-quote">
         <div class="reveal">
           <h2 style="color: var(--primary); margin-bottom: var(--space-s);" data-i18n="quote.title">Request a Quote</h2>
           <p style="font-size: var(--step-1);" data-i18n="quote.desc">We appreciate your interest in our products. Please provide the following information to receive your quote as soon as possible.</p>
@@ -173,7 +173,7 @@
             <p style="display: flex; align-items: center; gap: 1ch;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg> <strong data-i18n="quote.location">Location:</strong> Zapopan, Jalisco</p>
           </div>
         </div>
-        <form class="contact-form reveal" style="background: oklch(100% 0 0 / 0.05); padding: var(--space-xl); border-radius: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-m);">
+        <form class="contact-form reveal grid-form" style="background: oklch(100% 0 0 / 0.05); padding: var(--space-xl); border-radius: 16px;">
           <div class="form-group">
             <label style="color: var(--primary);" data-i18n="quote.form.name">Name*</label>
             <input type="text" required placeholder="Your Full Name" data-i18n-placeholder="quote.form.namePlaceholder" style="color: white; border-color: oklch(100% 0 0 / 0.2);">
@@ -190,19 +190,19 @@
             <label style="color: var(--primary);" data-i18n="quote.form.email">Email</label>
             <input type="email" placeholder="email@example.com" data-i18n-placeholder="quote.form.emailPlaceholder" style="color: white; border-color: oklch(100% 0 0 / 0.2);">
           </div>
-          <div class="form-group" style="grid-column: span 2;">
+          <div class="form-group span-2">
             <label style="color: var(--primary);" data-i18n="quote.form.product">Product of Interest</label>
             <input type="text" placeholder="Disper Zn, Humic, etc." data-i18n-placeholder="quote.form.productPlaceholder" style="color: white; border-color: oklch(100% 0 0 / 0.2);">
           </div>
-          <div class="form-group" style="grid-column: span 2;">
+          <div class="form-group span-2">
             <label style="color: var(--primary);" data-i18n="quote.form.features">Product Features</label>
             <textarea rows="3" placeholder="Additional requirements" data-i18n-placeholder="quote.form.featuresPlaceholder" style="color: white; border-color: oklch(100% 0 0 / 0.2);"></textarea>
           </div>
-          <div class="form-group" style="grid-column: span 2; flex-direction: row; align-items: center; gap: 1ch;">
+          <div class="form-group span-2 flex-row">
             <input type="checkbox" id="terms" required style="width: auto;">
             <label for="terms" style="font-size: var(--step--2); text-transform: none;" data-i18n="quote.form.terms">By clicking here you agree to our terms and policy.</label>
           </div>
-          <button type="submit" class="btn" style="grid-column: span 2;" data-i18n="quote.form.submit">Send Request</button>
+          <button type="submit" class="btn span-2" data-i18n="quote.form.submit">Send Request</button>
         </form>
       </div>
     </section>

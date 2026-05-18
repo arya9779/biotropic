@@ -111,7 +111,7 @@ function renderModal(key) {
   const name = names[key];
 
   body.innerHTML = `
-    <div style="display: grid; grid-template-columns: 300px 1fr; gap: 2rem; align-items: start;">
+    <div class="modal-grid">
       <div style="background: #f8f8f8; padding: 1rem; border-radius: 8px;">
         <img src="${img}" alt="${name}" style="width: 100%; height: auto; mix-blend-mode: multiply;">
       </div>

@@ -562,3 +562,63 @@ footer {
   background: linear-gradient(to right, var(--primary), transparent);
   opacity: 0.5;
 }
+
+/* MOBILE & GRID RESPONSIVENESS */
+.grid-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: center;
+}
+.grid-quote {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-3xl);
+  align-items: start;
+}
+.grid-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-m);
+}
+.modal-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.span-2 {
+  grid-column: span 2;
+}
+.flex-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 1ch;
+}
+
+@media (max-width: 768px) {
+  .grid-2col, .grid-quote, .grid-form, .modal-grid {
+    grid-template-columns: 1fr !important;
+    gap: var(--space-xl);
+  }
+  .span-2 {
+    grid-column: span 1 !important;
+  }
+  
+  /* Navbar mobile */
+  nav {
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    justify-content: space-between;
+  }
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .nav-actions {
+    order: 2;
+  }
+}
