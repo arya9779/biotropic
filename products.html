@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Productos | Bio Tropic</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree:wght@300;400;600;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/src/style.css">
+  <style>
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: oklch(0% 0 0 / 0.8);
+      backdrop-filter: blur(10px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: var(--space-m);
+    }
+    .modal-content {
+      background: white;
+      max-width: 900px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 12px;
+      padding: var(--space-2xl);
+      position: relative;
+    }
+    .close-modal {
+      position: absolute;
+      top: var(--space-m);
+      right: var(--space-m);
+      cursor: pointer;
+      font-size: 2rem;
+      color: var(--base);
+    }
+    .spec-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+      margin-top: var(--space-xl);
+    }
+    @media (max-width: 768px) {
+      .spec-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body style="background: oklch(98% 0.005 160);">
+
+  <nav>
+    <a href="/" class="logo">
+      <img src="/logo.png" alt="Bio Tropic Logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="/" data-i18n="nav.home">Home</a></li>
+      <li><a href="/#empresa" data-i18n="nav.company">Company</a></li>
+      <li><a href="/products.html" data-i18n="nav.products">Products</a></li>
+      <li><a href="/#cotizacion" data-i18n="nav.quote">Quote</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="/#cotizacion" class="btn" style="padding: var(--space-xs) var(--space-m); font-size: var(--step--2);" data-i18n="nav.inquiryNow">Inquiry Now</a>
+    </div>
+  </nav>
+
+  <header class="section-padding" style="background: var(--base); color: var(--surface); text-align: center; margin-top: 5rem; position: relative; overflow: hidden;">
+    <div style="position: absolute; inset: 0; background: url('/field.png'); background-size: cover; background-position: center; opacity: 0.15; filter: grayscale(1);"></div>
+    <div class="container" style="position: relative; z-index: 1;">
+      <h1 class="reveal" style="font-size: var(--step-5); margin-bottom: var(--space-s);" data-i18n="prod.header.title">Nuestros Productos Agrícolas</h1>
+      <p class="reveal" style="font-size: var(--step-1); max-width: 80ch; margin: 0 auto; color: var(--primary);" data-i18n="prod.header.desc">
+        Son el distintivo de aquellos agros nutrientes que están modernizando la agricultura gracias a su avanzada tecnología de fabricación que garantiza un mecanismo de total disolución.
+      </p>
+    </div>
+  </header>
+
+  <main style="background: oklch(98% 0.005 160); padding-bottom: var(--space-3xl);">
+    <div class="container">
+      
+      <!-- SINERGY LINE -->
+      <div id="sinergy" class="category-group">
+        <div class="category-header reveal">
+          <h2 data-i18n="prod.sinergy.title">Correctores Sinergy</h2>
+          <div class="line"></div>
+        </div>
+        <div class="catalog-grid">
+          <div class="compact-card reveal" onclick="openProduct('ca')">
+            <div class="image-wrapper"><img src="/ca.png" alt="Disper Ca Sinergy" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Ca Sinergy</h3>
+            <p data-i18n="prod.ca.desc">Calcio de alta asimilación con tecnología WSG.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('mg')">
+            <div class="image-wrapper"><img src="/mg.png" alt="Disper Mg Synergy" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Mg Synergy</h3>
+            <p data-i18n="prod.mg.desc">Potenciador de clorofila y fotosíntesis.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('mn')">
+            <div class="image-wrapper"><img src="/mn.png" alt="Disper Mn Sinergy" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Mn Sinergy</h3>
+            <p data-i18n="prod.mn.desc">Corrector de carencias de manganeso.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('zn')">
+            <div class="image-wrapper"><img src="/zn.png" alt="Disper Zn Sinergy" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Zn Sinergy</h3>
+            <p data-i18n="prod.zn.desc">Prevención y corrección de zinc.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SOIL CONDITIONERS -->
+      <div id="soil" class="category-group">
+        <div class="category-header reveal">
+          <h2 data-i18n="prod.soil.title">Acondicionadores de Suelo</h2>
+          <div class="line"></div>
+        </div>
+        <div class="catalog-grid">
+          <div class="compact-card reveal" onclick="openProduct('osmotic')">
+            <div class="image-wrapper"><img src="/osmoticgs.png" alt="Disper Osmotic GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Osmotic GS</h3>
+            <p data-i18n="prod.osmotic.desc">Bioestimulante para estrés salino e hídrico.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('alghum')">
+            <div class="image-wrapper"><img src="/alghumgs.png" alt="Disper Alghum GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Alghum GS</h3>
+            <p data-i18n="prod.alghum.desc">Mejora del suelo desde los primeros estadios.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('humic')">
+            <div class="image-wrapper"><img src="/humic85gs.png" alt="Disper Humic 85% GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Humic 85% GS</h3>
+            <p data-i18n="prod.humic.desc">Extractos húmicos altamente concentrados.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CYCLE & DEFICIENCY -->
+      <div id="cycle" class="category-group">
+        <div class="category-header reveal">
+          <h2 data-i18n="prod.cycle.title">Ciclo de Cultivo y Carencias</h2>
+          <div class="line"></div>
+        </div>
+        <div class="catalog-grid">
+          <div class="compact-card reveal" onclick="openProduct('chlorophyl')">
+            <div class="image-wrapper"><img src="/chlorophylgs.png" alt="Disper Chlorophyl GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Chlorophyl GS</h3>
+            <p data-i18n="prod.chlorophyl.desc">Inductor de vitalidad para etapas críticas.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('size')">
+            <div class="image-wrapper"><img src="/sizegs.png" alt="Disper Size GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Size GS</h3>
+            <p data-i18n="prod.size.desc">Optimización de tamaño y calidad de fruto.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('fer6')">
+            <div class="image-wrapper">
+              <span style="position: absolute; top: 1rem; right: 1rem; font-size: 0.7rem; font-weight: 900; color: var(--primary); text-transform: uppercase;" data-i18n="prod.deficiency.tag1">Quelato de Hierro</span>
+              <img src="/6gs.png" alt="Disper Fer 6% GS" style="mix-blend-mode: multiply;">
+            </div>
+            <h3>Disper Fer 6% GS</h3>
+            <p data-i18n="prod.fer6.desc">Elevada eficacia en suelos alcalinos.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+          <div class="compact-card reveal" onclick="openProduct('complex')">
+            <div class="image-wrapper">
+              <span style="position: absolute; top: 1rem; right: 1rem; font-size: 0.7rem; font-weight: 900; color: var(--primary); text-transform: uppercase;" data-i18n="prod.deficiency.tag2">Microelementos</span>
+              <img src="/complexgs.png" alt="Disper Complex GS" style="mix-blend-mode: multiply;">
+            </div>
+            <h3>Disper Complex GS</h3>
+            <p data-i18n="prod.complex.desc">Corrector de deficiencias múltiples.</p>
+            <button class="btn-outline" data-i18n="prod.btn.ficha">Ficha Técnica</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- MODAL TEMPLATE -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal" onclick="closeModal()">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer style="background: var(--base); color: var(--surface); padding: var(--space-xl) 0; text-align: center;">
+    <div class="container">
+      <p data-i18n="footer.text">&copy; 2026 Bio Tropic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
