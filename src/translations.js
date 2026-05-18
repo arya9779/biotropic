@@ -23,6 +23,13 @@ export const translations = {
 
     "atmosphere.title": "Science driven by Nature.",
 
+    "divisions.agro.tag": "Agro Nutrients",
+    "divisions.agro.title": "Science Driven by Nature",
+    "divisions.agro.desc": "Innovative technologies focused on total assimilation and sustainable crop development.",
+    "divisions.turf.tag": "Turf & Landscaping",
+    "divisions.turf.title": "High Performance Greens",
+    "divisions.turf.desc": "Precision liquid nutrition designed to meet the extreme demands of professional golf courses.",
+
     "solutions.title": "Our Solutions",
     "solutions.desc": "Engineering the future of agriculture through precision nutrition and advanced bio-stimulants.",
     "solutions.sinergy.tag": "Sinergy Correctors",
@@ -115,6 +122,13 @@ export const translations = {
     "featured.explore": "Explorar Todo el Catálogo",
 
     "atmosphere.title": "Ciencia impulsada por la Naturaleza.",
+
+    "divisions.agro.tag": "Agro Nutrientes",
+    "divisions.agro.title": "Ciencia Impulsada por la Naturaleza",
+    "divisions.agro.desc": "Tecnologías innovadoras enfocadas en la asimilación total y el desarrollo sostenible de los cultivos.",
+    "divisions.turf.tag": "Campos Deportivos",
+    "divisions.turf.title": "Campos de Alto Rendimiento",
+    "divisions.turf.desc": "Nutrición líquida de precisión diseñada para cumplir con las exigencias extremas de los campos de golf profesionales.",
 
     "solutions.title": "Nuestras Soluciones",
     "solutions.desc": "Diseñando el futuro de la agricultura a través de la nutrición de precisión y bioestimulantes avanzados.",

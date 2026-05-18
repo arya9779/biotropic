@@ -606,12 +606,21 @@ footer {
 }
 
 @media (max-width: 768px) {
-  .grid-2col, .grid-quote, .grid-form, .modal-grid {
+  .grid-2col, .grid-quote, .grid-form, .modal-grid, .divisions-grid {
     grid-template-columns: 1fr !important;
     gap: var(--space-xl);
   }
   .span-2 {
     grid-column: span 1 !important;
+  }
+  
+  #empresa {
+    text-align: center;
+  }
+  
+  .division-card {
+    text-align: center;
+    min-height: 400px; /* Make it smaller on mobile so it doesn't take up the whole screen */
   }
   
   /* Navbar mobile */
