@@ -6,6 +6,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // Initialize i18n
   initI18n();
 
+  // Burger menu toggle
+  const burgerMenu = document.getElementById('burgerMenu');
+  const navLinks = document.querySelector('.nav-links');
+  if (burgerMenu && navLinks) {
+    burgerMenu.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  }
+
   // Scroll reveal animation
   const reveals = document.querySelectorAll('.reveal');
 

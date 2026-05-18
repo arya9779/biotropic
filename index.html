@@ -27,6 +27,9 @@
     </ul>
     <div class="nav-actions">
       <a href="/#cotizacion" class="btn" style="padding: var(--space-xs) var(--space-m); font-size: var(--step--2);" data-i18n="nav.inquiryNow">Inquiry Now</a>
+      <button class="burger-menu" id="burgerMenu" aria-label="Menu" style="margin-left: 1rem;">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
     </div>
   </nav>
 
@@ -66,30 +69,24 @@
     <section class="section-padding" style="background: white;">
       <div class="container">
         <h2 class="reveal" style="text-align: center; margin-bottom: var(--space-2xl);" data-i18n="featured.title">Nuestros Productos Destacados</h2>
-        <div class="product-grid">
-          <div class="reveal detail-card" style="text-align: center; border-bottom: 4px solid var(--primary);">
-            <div style="flex-grow: 1;">
-              <img src="/humic85gs.png" alt="Disper Humic 85% GS" style="height: 180px; width: auto; margin-bottom: 1rem; mix-blend-mode: multiply;">
-              <h3 style="color: var(--base); margin-bottom: 0.5rem;">Disper Humic 85% GS</h3>
-              <p style="font-size: var(--step--1); color: var(--text-muted); margin-bottom: 1rem;" data-i18n="featured.humic.desc">Extractos húmicos altamente concentrados en gránulos 100% solubles.</p>
-            </div>
-            <a href="/products.html#soil" class="btn" style="padding: 0.5rem 1.5rem; font-size: var(--step--2); width: 100%;" data-i18n="featured.btn">Ver Detalles</a>
+        <div class="catalog-grid">
+          <div class="compact-card reveal" onclick="window.location.href='/products.html#soil'">
+            <div class="image-wrapper"><img src="/humic85gs.png" alt="Disper Humic 85% GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Humic 85% GS</h3>
+            <p data-i18n="featured.humic.desc">Extractos húmicos altamente concentrados en gránulos 100% solubles.</p>
+            <button class="btn-outline" data-i18n="featured.btn">Ver Detalles</button>
           </div>
-          <div class="reveal detail-card" style="text-align: center; border-bottom: 4px solid var(--primary);">
-            <div style="flex-grow: 1;">
-              <img src="/chlorophylgs.png" alt="Disper Chlorophyl GS" style="height: 180px; width: auto; margin-bottom: 1rem; mix-blend-mode: multiply;">
-              <h3 style="color: var(--base); margin-bottom: 0.5rem;">Disper Chlorophyl GS</h3>
-              <p style="font-size: var(--step--1); color: var(--text-muted); margin-bottom: 1rem;" data-i18n="featured.chlorophyl.desc">Inductor de vitalidad diseñado para las etapas más críticas del cultivo.</p>
-            </div>
-            <a href="/products.html#cycle" class="btn" style="padding: 0.5rem 1.5rem; font-size: var(--step--2); width: 100%;" data-i18n="featured.btn">Ver Detalles</a>
+          <div class="compact-card reveal" onclick="window.location.href='/products.html#cycle'">
+            <div class="image-wrapper"><img src="/chlorophylgs.png" alt="Disper Chlorophyl GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Chlorophyl GS</h3>
+            <p data-i18n="featured.chlorophyl.desc">Inductor de vitalidad diseñado para las etapas más críticas del cultivo.</p>
+            <button class="btn-outline" data-i18n="featured.btn">Ver Detalles</button>
           </div>
-          <div class="reveal detail-card" style="text-align: center; border-bottom: 4px solid var(--primary);">
-            <div style="flex-grow: 1;">
-              <img src="/complexgs.png" alt="Disper Complex GS" style="height: 180px; width: auto; margin-bottom: 1rem; mix-blend-mode: multiply;">
-              <h3 style="color: var(--base); margin-bottom: 0.5rem;">Disper Complex GS</h3>
-              <p style="font-size: var(--step--1); color: var(--text-muted); margin-bottom: 1rem;" data-i18n="featured.complex.desc">Mezcla equilibrada de microelementos para carencias múltiples.</p>
-            </div>
-            <a href="/products.html#deficiency" class="btn" style="padding: 0.5rem 1.5rem; font-size: var(--step--2); width: 100%;" data-i18n="featured.btn">Ver Detalles</a>
+          <div class="compact-card reveal" onclick="window.location.href='/products.html#deficiency'">
+            <div class="image-wrapper"><img src="/complexgs.png" alt="Disper Complex GS" style="mix-blend-mode: multiply;"></div>
+            <h3>Disper Complex GS</h3>
+            <p data-i18n="featured.complex.desc">Mezcla equilibrada de microelementos para carencias múltiples.</p>
+            <button class="btn-outline" data-i18n="featured.btn">Ver Detalles</button>
           </div>
         </div>
         <div style="text-align: center; margin-top: var(--space-xl);">
@@ -116,7 +113,7 @@
         
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-m);">
           
-          <div class="reveal" style="position: relative; height: 400px; border-radius: 4px; overflow: hidden; group;">
+          <div class="reveal solution-card group">
             <img src="/agro.png" alt="Sinergy Line" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease;" class="hover-zoom">
             <div style="position: absolute; inset: 0; background: linear-gradient(to top, oklch(15% 0.02 160 / 0.9), transparent); display: flex; flex-direction: column; justify-content: flex-end; padding: var(--space-xl); color: white;">
               <span style="font-size: var(--step--2); color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem;" data-i18n="solutions.sinergy.tag">Correctores Sinergy</span>
@@ -126,7 +123,7 @@
             </div>
           </div>
 
-          <div class="reveal" style="position: relative; height: 400px; border-radius: 4px; overflow: hidden;">
+          <div class="reveal solution-card">
             <img src="/field.png" alt="Soil Conditioners" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease;" class="hover-zoom">
             <div style="position: absolute; inset: 0; background: linear-gradient(to top, oklch(15% 0.02 160 / 0.9), transparent); display: flex; flex-direction: column; justify-content: flex-end; padding: var(--space-xl); color: white;">
               <span style="font-size: var(--step--2); color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem;" data-i18n="solutions.soil.tag">Acondicionadores de Suelo</span>
@@ -136,7 +133,7 @@
             </div>
           </div>
 
-          <div class="reveal" style="position: relative; height: 400px; border-radius: 4px; overflow: hidden;">
+          <div class="reveal solution-card">
             <img src="/farm.png" alt="Crop Cycle" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease;" class="hover-zoom">
             <div style="position: absolute; inset: 0; background: linear-gradient(to top, oklch(15% 0.02 160 / 0.9), transparent); display: flex; flex-direction: column; justify-content: flex-end; padding: var(--space-xl); color: white;">
               <span style="font-size: var(--step--2); color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem;" data-i18n="solutions.cycle.tag">Ciclo de cultivo</span>
@@ -146,7 +143,7 @@
             </div>
           </div>
 
-          <div class="reveal" style="position: relative; height: 400px; border-radius: 4px; overflow: hidden;">
+          <div class="reveal solution-card">
             <img src="/turf.png" alt="Deficiency Correctors" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease;" class="hover-zoom">
             <div style="position: absolute; inset: 0; background: linear-gradient(to top, oklch(15% 0.02 160 / 0.9), transparent); display: flex; flex-direction: column; justify-content: flex-end; padding: var(--space-xl); color: white;">
               <span style="font-size: var(--step--2); color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem;" data-i18n="solutions.deficiency.tag">Correctores de Carencias</span>
